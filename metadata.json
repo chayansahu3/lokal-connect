@@ -1,0 +1,8 @@
+{
+  "name": "LokalConnect",
+  "description": "A hyperlocal community mobile app for sharing local posts, job notices, and announcements with AI-powered assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
